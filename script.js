@@ -62,7 +62,6 @@
     bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
     nav.classList.toggle('solid', y > 30);
     nav.classList.toggle('hide', y > last && y > 400); last = y;
-    if (img && !reduce && y < innerHeight * 1.2) img.style.transform = `translateY(${-y * 0.12}px)`;
   }, { passive: true });
 
   if (reduce || matchMedia('(hover: none)').matches) {
